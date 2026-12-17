@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>Song Break</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="row">
+      <p class="count"><span id="count">0</span><span class="of"> / <span id="goal">10</span>曲</span></p>
+      <button id="toggle" type="button"></button>
+    </div>
+    <p id="status" class="status"></p>
+    <label class="row">
+      <span>音量を下げるまでの曲数</span>
+      <input id="target" type="number" min="1" max="99" step="1" inputmode="numeric" />
+    </label>
+    <div class="field">
+      <div class="row">
+        <label for="duck">下げたときの音量</label>
+        <output id="duck-value" for="duck"></output>
+      </div>
+      <input id="duck" type="range" min="0" max="90" step="5" />
+    </div>
+    <button id="resume" type="button"></button>
+    <script src="popup.js"></script>
+  </body>
+</html>
